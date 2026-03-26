@@ -12,7 +12,7 @@ import android.graphics.Bitmap;
 
 public class DrawingView extends View {
 
-    private Paint paint = new Paint();
+    private Paint paint = new Paint(); //1
     private Path path = new Path();
     private Bitmap backgroundBitmap;
 
